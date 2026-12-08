@@ -44,6 +44,6 @@ These two files are only needed to re-run notebooks 01 and 02. Everything those 
 ## Milestone 6 results and reproducibility
 
 - `05_sensitivity_analysis.ipynb` tests travel time, demand growth, model parameters, and site availability. Budget searches use the best feasible coverage and the solver's bound to classify each tested budget. Unresolved searches retain their available bounds in the tables.
-- `06_fixed_site_monte_carlo.ipynb` reproduces the fixed ten-site demand experiment in Section 7.2, Table 8 and Figure 9 of the Milestone 6 report. It uses the prepared repository inputs and runs with NumPy, pandas, and Matplotlib. Run it from the repository root or the `Notebooks` folder. It does not need a Gurobi license.
+- `06_fixed_site_monte_carlo.ipynb` reproduces the fixed ten-site demand experiment in Section 6.2, Table 8 and Figure 9 of the Milestone 6 report. It uses the prepared repository inputs and runs with NumPy, pandas, and Matplotlib. Run it from the repository root or the `Notebooks` folder. It does not need a Gurobi license.
 
 The run order is **01 → 02 → 03 → 04 → 05 → 06**. To reproduce the final analyses from the included prepared data, run notebooks 04, 05, and 06 in that order from `Notebooks/`. Keep their default parameters: notebook 05 uses five random-growth draws (seeds 0–4), and notebook 06 uses seed `20261116` with 500 draws at each of five growth levels (2,500 scenarios total). At doubled demand, notebook 06 should report mean coverage of about 98.07%, with 7 of 500 draws meeting 99%; all 2,500 scenarios exceed 95%.
